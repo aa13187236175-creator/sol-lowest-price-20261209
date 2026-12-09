@@ -7,7 +7,7 @@ the next 24 hours, plus a few words on why, to /output/entry.txt.
 
 import os
 
-LINE = ("$118.42 — leveraged longs get flushed into thin weekend "
+LINE = ("$117.85 — leveraged longs get flushed into thin weekend "
         "liquidity as traders de-risk ahead of the CPI print, wicking "
         "SOL briefly below $120 before buyers step in.")
 
